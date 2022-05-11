@@ -20,3 +20,8 @@ Servidor web Java:
 - Apache Tomcat 9.0.62
 - - Instalar e garantir que esteja rodando na porta 8080, através da URL: "localhost:8080"
 
+Migrations:
+- Flyway Migration para MySQL
+
+Framework front-end:
+- Bootstrap
